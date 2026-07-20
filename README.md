@@ -1,14 +1,18 @@
 # Fuzzy string matching of companies' names
 
+> [!NOTE]
+> This is a historical internship project from Spring 2020. The code and dependencies are not maintained.
+
 ## About
-This application provides help in finding legally associated companies.
+
+This application identifies potentially related companies by matching a query company name against a provided list of company names.
 
 Input:
-- company name, whose related companies we would like to find (query)
-- list of companies' names, among which the search is conducted (database)
+- a company name to search for (query)
+- a list of company names to search against (database)
 
 Output:
-- list of potentially associated companies
+- a list of potentially related companies
 
 ## Prerequisites:
 
